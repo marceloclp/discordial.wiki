@@ -1,4 +1,3 @@
-### Plugins
 Plugins are classes decorated with the `@DiscordialPlugin()` decorator. They are your interface for connecting functionality to discord events.
 
 You must be tired of reading the same thing, so let's get to the specifics of plugins. Plugins can be static, like the ones you've seen before. But they can also be dynamic, adding more flexibility for community-made plugins.
