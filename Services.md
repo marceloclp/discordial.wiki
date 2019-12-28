@@ -19,4 +19,4 @@ export class TransientService {}
 export class SingletonService {}
 ```
 
-There is still a third scope option, which is the synthetic, but this is a WIP feature, and should be avoided unless you know what you are doing or wants to help with development.
+There is still a third scope option, which is the synthetic, but this is a WIP feature, and should be avoided unless you know what you are doing or want to help with development.
