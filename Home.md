@@ -4,7 +4,7 @@
 * [Fundamentals](https://github.com/marceloclp/discordial/wiki/Fundamentals)
   * [Plugins](https://github.com/marceloclp/discordial/wiki/Plugins)
   * [Services](https://github.com/marceloclp/discordial/wiki/Services)
-  * <a src="https://github.com/marceloclp/discordial/wiki/Synthetic-Objects">Synthetic Objects</a>
+  * [Synthetic Objects](https://github.com/marceloclp/discordial/wiki/Synthetic-Objects)
 
 ### Roadmap
 * Create a `@types/discordial` package.
