@@ -43,7 +43,7 @@ $ npm install discordial
 
 ### Usage
 
-Import `Discordial` and start the bot by creating an instance and passing your bot token that can be found on the [Discord Developer Portal](https://discordapp.com/developers/applications/).
+Import `Discordial` and start the bot by creating an instance and by providing your bot token that can be found on the [Discord Developer Portal](https://discordapp.com/developers/applications/).
 ```ts
 import { Discordial } from "discordial";
 
