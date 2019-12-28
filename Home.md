@@ -5,9 +5,3 @@
   * [Plugins](https://github.com/marceloclp/discordial/wiki/Plugins)
   * [Services](https://github.com/marceloclp/discordial/wiki/Services)
   * [Synthetic Objects](https://github.com/marceloclp/discordial/wiki/Synthetic-Objects)
-
-### Roadmap
-* Create a `@types/discordial` package.
-* Implement basic services to interact with databases (expected support to mongodb and mysql).
-* Implement Synthetic Objects functionality.
-* Implement `Guards` logic to protect endpoints from being used by users who do not possess enough permissions (i.e. roles).
